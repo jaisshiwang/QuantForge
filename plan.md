@@ -102,6 +102,7 @@ Create new code one file at a time unless the user explicitly requests a batch. 
 
 ### Phase 0 — Decisions, safety, and contracts
 
+- Current draft: [Decision 0001 — MVP scope, trading modes, and safety boundaries](docs/decisions/0001-mvp-scope-and-safety.md). This is provisional and must be revisited before implementation depends on its operating scope.
 - Define the initial asset universe, exchange type, quote currency, timeframes, and spot-versus-derivatives scope.
 - Define the difference between research, backtest, paper, and live modes.
 - Define configuration, secrets, audit events, and kill-switch behaviour.
